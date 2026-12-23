@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102445">
+  <title>安心练 · 反诈陪练 Agent</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="主导航">
+    <button class="brand" data-nav="home"><span class="brand-icon">✓</span><span>安心练<small>反诈陪练 Agent</small></span></button>
+    <nav>
+      <button data-nav="home" class="nav active"><span class="nav-icon">⌂</span>首页</button>
+      <button data-nav="setup" class="nav"><span class="nav-icon">◎</span>模拟演习</button>
+      <button data-nav="learn" class="nav"><span class="nav-icon">▤</span>知识中心</button>
+      <button data-nav="history" class="nav"><span class="nav-icon">◷</span>训练记录</button>
+    </nav>
+    <section class="sidebar-info"><span class="eyebrow">安全承诺</span><h3>安全环境，安心练习</h3><p>所有情节均为教学模拟。没有真实资金操作，也不需要个人敏感信息。</p></section>
+    <span class="sidebar-footer">智能交互技术 · 课程作品</span>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div><span class="current-path" id="breadcrumb">反诈训练工作台 / 首页</span></div><div class="top-actions"><span class="badge state" id="mode-status"><i></i>本地规则模式</span><button class="mode-toggle" id="mode-toggle" type="button" aria-pressed="false">◌　适老模式</button></div></header>
+    <main id="app" tabindex="-1" aria-live="polite"></main>
+    <footer class="footer"><span>安心练 · 让防骗能力从练习中成长</span><span>仅用于安全教育模拟</span></footer>
+  </div>
+  <dialog id="confirm-dialog" class="dialog" aria-labelledby="exit-title"><h2 id="exit-title">结束本次模拟演习？</h2><p>你随时可以停止。系统将保存已经完成的模拟决策并显示复盘建议。</p><form method="dialog"><button value="cancel" class="secondary">继续演习</button><button value="exit" class="primary">确认退出</button></form></dialog>
+  <div id="toast" role="status" class="toast" hidden></div>
+  <script src="local-api.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
